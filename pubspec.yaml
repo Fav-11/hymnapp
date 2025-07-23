@@ -1,0 +1,50 @@
+name: FsfHymn
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_native_splash: ^2.4.6
+  supabase_flutter: ^2.9.1
+  cupertino_icons: ^1.0.8
+  fab_circular_menu_plus: ^0.0.1
+  sidebarx: ^0.17.1
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.12.0
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/173387.jpg
+    - assets/fsflogo.jpg
+    - assets/fsflogo2.jpg
+    - assets/iconlogo.png
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/iconlogo.png"
+
+flutter_native_splash:
+  color: "#000000"
+  image: assets/fsflogo2.jpg
+  android: true
+  ios: true
+
+android_12:
+  color: "#000000"
+  image: assets/fsflogo2.jpg
+  icon_background_color: "#000000"
+
