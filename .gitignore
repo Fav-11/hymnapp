@@ -43,3 +43,22 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Platform build outputs
+android/build/
+ios/build/
+web/build/
+
+# Node (website)
+node_modules/
+website/dist/
+
+# Cloudflare local state and secrets
+.wrangler/
+.dev.vars
+
+# Supabase CLI cache
+supabase/.temp/
+
+# Local tool caches
+.freebuff/

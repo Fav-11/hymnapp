@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact &amp; Support — FSF Hymn</title>
+<meta name="description" content="Contact FSF Hymn support by J-tech." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Libre+Caslon+Display:wght@400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/src/css/main.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner container">
+    <div class="site-logo">
+      <img src="/assets/fsflogo2.jpg" alt="FSF Hymn logo" />
+      <div class="wordmark">FSF <span class="accent">Hymn</span></div>
+    </div>
+    <nav class="desktop-nav">
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/features.html">Features</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="#support" class="active">Support</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#get-app" class="btn btn--primary btn--large">Get the Android App</a>
+      <button class="mobile-menu-btn" aria-label="Open menu">&#9776;</button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" aria-label="Close menu">&times;</button>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/about.html">About</a>
+    <a href="/features.html">Features</a>
+    <a href="/faq.html">FAQ</a>
+    <a href="/support.html" class="active">Support</a>
+  </nav>
+  <div class="header-actions">
+    <a href="https://github.com/Fav-11/hymnapp/releases/download/v1.1.0/app-release.apk" class="btn btn--primary btn--large" download>Download Android APK</a>
+  </div>
+</div>
+
+<main class="legal-page" style="padding-top:2rem;">
+  <div class="legal-header">
+    <h1>Contact &amp; Support</h1>
+    <div class="legal-meta">
+      <span>Last updated: <time datetime="2026-12-26">December 26, 2026</time></span>
+    </div>
+  </div>
+
+  <div class="legal-section">
+    <h2>Get in touch</h2>
+    <p>Have a question about FSF Hymn? Email us at:</p>
+    <p style="font-size:1.1rem; font-weight:500; color:var(--brand-wine); margin:1rem 0;"><a href="mailto:support@jtechcloud.com" style="color:var(--brand-wine);">support@jtechcloud.com</a></p>
+    <p style="color:var(--text-secondary);">This is the official support email for FSF Hymn by J-tech.</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>Common support topics</h2>
+    <ul>
+      <li><strong>Restore offline access:</strong> Sign in with the email you used to purchase.</li>
+      <li><strong>Refunds:</strong> A verified refund revokes offline-saving entitlement. Saved hymns remain readable.</li>
+      <li><strong>Privacy questions:</strong> Read our <a href="/privacy.html">Privacy Policy</a>.</li>
+    </ul>
+  </div>
+
+  <div class="legal-section">
+    <h2>Response expectations</h2>
+    <p>We aim to respond to support emails within 3 business days. Response times are not guaranteed.</p>
+  </div>
+
+  <div class="legal-contact">
+    <h3>Legal pages</h3>
+    <ul style="list-style:none; padding:0; margin:0;">
+      <li style="margin-bottom:0.5rem;"><a href="/privacy.html">Privacy Policy</a></li>
+      <li style="margin-bottom:0.5rem;"><a href="/terms.html">Terms of Service</a></li>
+    </ul>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="/assets/fsflogo2.jpg" alt="FSF Hymn logo" />
+          <div style="font-family:var(--font-display); font-size:1.25rem; font-weight:400; color:var(--text-primary);">FSF <span style="color:var(--brand-wine);">Hymn</span></div>
+        </div>
+        <p style="color:var(--text-secondary); font-size:0.9rem; line-height:1.6; margin-bottom:1.5rem;">Christian hymns for worship and praise. Browse, search, read and save hymns offline on Android.</p>
+        <div class="developer">
+          <span>&#169;</span> <span style="color:var(--text-primary); font-weight:500;">J-tech</span>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">App</div>
+        <ul class="footer-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/features.html">Features</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Legal &amp; Support</div>
+        <ul class="footer-links">
+          <li><a href="/privacy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms of Service</a></li>
+          <li><a href="/support.html">Contact Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Get the App</div>
+        <ul class="footer-links">
+          <li><a href="#get-app" class="btn btn--outline btn--sm" style="width:100%; justify-content:center;">Download Android APK</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p><span id="year"></span> J-tech. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const btn = document.querySelector('.mobile-menu-btn');
+const menu = document.getElementById('mobile-menu');
+const closeBtn = document.querySelector('.mobile-menu-close');
+
+function openMenu() {
+  menu.classList.add('open');
+  btn.setAttribute('aria-expanded', 'true');
+}
+
+function closeMenu() {
+  menu.classList.remove('open');
+  btn.setAttribute('aria-expanded', 'false');
+}
+
+btn.addEventListener('click', openMenu);
+closeBtn.addEventListener('click', closeMenu);
+
+menu.querySelectorAll('a').forEach((a) => {
+  a.addEventListener('click', closeMenu);
+});
+</script>
+</body>
+</html>

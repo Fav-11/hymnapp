@@ -1,0 +1,11 @@
+name = "fsf-hymn-payments"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SUPABASE_URL = "https://vcqrzjucroamwkwtqeqi.supabase.co"
+SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZjcXJ6anVjcm9hbXdrd3RxZXFpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTE3MTY5OTUsImV4cCI6MjA2NzI5Mjk5NX0.7fD_nuT7QgTkYP7vHskKvk8QIpQEd2QMzHgYCJLNu5s"
+
+# Secrets (never in this file) — set with:
+#   wrangler secret put PAYSTACK_SECRET_KEY
+#   wrangler secret put SUPABASE_SERVICE_ROLE_KEY

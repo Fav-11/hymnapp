@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FSF Hymn — Your hymns. Your worship. Always within reach.</title>
+<meta name="description" content="FSF Hymn is the official Christian hymn app by J-tech. Browse, search, read and save hymns offline." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Libre+Caslon+Display:wght@400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/src/css/main.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+</script>
+<script type="module" src="/src/js/hero.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner container">
+    <div class="site-logo">
+      <img src="/assets/fsflogo2.jpg" alt="FSF Hymn logo" />
+      <div class="wordmark">FSF <span class="accent">Hymn</span></div>
+    </div>
+    <nav class="desktop-nav">
+      <a href="#hero" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+      <a href="/support.html">Support</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#get-app" class="btn btn--primary btn--large header-cta">Get the Android App</a>
+      <button class="mobile-menu-btn" aria-label="Open menu">&#9776;</button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" aria-label="Close menu">&times;</button>
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#faq">FAQ</a>
+    <a href="/support.html">Support</a>
+  </nav>
+  <div class="header-actions">
+    <a href="https://github.com/Fav-11/hymnapp/releases/download/v1.1.0/app-release.apk" class="btn btn--primary btn--large" download>Download Android APK</a>
+  </div>
+</div>
+
+<main>
+<section id="hero" class="hero">
+  <canvas class="hero-canvas"></canvas>
+
+  <div class="webgl-fallback">
+    <div style="max-width:600px;">
+      <h1 style="font-family:var(--font-display); font-size:3rem; color:var(--text-primary); margin-bottom:1rem;">FSF Hymn</h1>
+      <p style="color:var(--text-secondary); font-size:1.25rem; margin-bottom:2rem;">Your hymns. Your worship. Always within reach.</p>
+      <a href="#get-app" class="btn btn--primary btn--large">Get the Android App</a>
+    </div>
+  </div>
+
+  <div class="container" style="position:relative; z-index:10; max-width:none; padding:0 1.5rem;">
+    <div class="hero-content">
+      <span class="kicker" style="display:inline-block; font-size:0.875rem; text-transform:uppercase; letter-spacing:0.15em; color:var(--brand-highlight); font-weight:500; margin-bottom:1rem;">Official app by J-tech</span>
+      <h1 style="font-family:var(--font-display); font-size:clamp(3rem, 9vw, 7rem); font-weight:400; line-height:1.05; letter-spacing:-0.03em; color:var(--text-primary); margin:0 0 1.5rem 0;">FSF Hymn</h1>
+      <p style="font-size:clamp(1rem, 1.5vw, 1.25rem); color:var(--text-secondary); max-width:620px; margin:0 0 2rem 0; line-height:1.7;">A beautiful library of Christian hymns for worship and praise. Browse, search, read lyrics and save hymns for offline use — free to start, ₦500 one-time for lifetime offline access.</p>
+      <div class="hero-actions" style="display:flex; gap:1rem; flex-wrap:wrap;">
+        <a href="#get-app" class="btn btn--primary btn--large">Get the Android App</a>
+        <a href="/features.html" class="btn btn--outline btn--large">See Features</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>About FSF Hymn</h2>
+      <p>Christian hymns for worship and praise, always within reach.</p>
+    </div>
+    <div class="about-grid" style="display:grid; grid-template-columns:1fr; gap:3rem; align-items:center;">
+      <div>
+        <h3 style="font-family:var(--font-display); font-size:2rem; color:var(--text-primary); margin-bottom:1rem;">A digital hymnal for every believer</h3>
+        <p style="color:var(--text-secondary); line-height:1.7; margin-bottom:1.5rem;">FSF Hymn gives you a free, searchable library of Christian hymns on your phone. Read lyrics, browse by title or number, and save your favourites for personal worship.</p>
+        <p style="color:var(--text-secondary); line-height:1.7; margin-bottom:1.5rem;">No account is needed to browse and read. Offline saving is a one-time ₦500 purchase for lifetime access — no subscription.</p>
+      </div>
+      <div style="display:flex; justify-content:center;">
+        <div class="card" style="max-width:340px;">
+          <h3 style="font-family:var(--font-display); margin-bottom:0.75rem;">Built by J-tech</h3>
+          <p style="color:var(--text-secondary); font-size:0.95rem; margin:0;">FSF Hymn is a product of J-tech. Android app, sideloaded distribution, with offline hymn library and secure payment verification.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="section" style="background:var(--background-secondary);">
+  <div class="container">
+    <div class="section-header">
+      <h2>Features</h2>
+      <p>Everything you need for personal hymn worship.</p>
+    </div>
+    <div class="features-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.5rem;">
+      <div class="card">
+        <div class="card-icon">&#9733;</div>
+        <h3>Browse &amp; Search</h3>
+        <p style="color:var(--text-secondary); font-size:0.95rem; margin:0;">Find hymns by title, number or lyrics in the full library.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">&#128214;</div>
+        <h3>Read Lyrics</h3>
+        <p style="color:var(--text-secondary); font-size:0.95rem; margin:0;">Read full hymn lyrics in a clean, readable view.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">&#127968;</div>
+        <h3>Save Offline</h3>
+        <p style="color:var(--text-secondary); font-size:0.95rem; margin:0;">One-time ₦500 purchase for lifetime offline access to your saved hymns.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">&#128196;</div>
+        <h3>No Account Required</h3>
+        <p style="color:var(--text-secondary); font-size:0.95rem; margin:0;">Browse and read freely. Sign-in only for purchase and restore.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="get-app" class="section" style="position:relative; overflow:hidden;">
+  <div class="container">
+    <div class="section-header" style="text-align:center;">
+      <h2>Get the Android App</h2>
+      <p>Download FSF Hymn for Android.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:1.5rem; align-items:center; text-align:center;">
+      <p style="color:var(--text-secondary); max-width:560px; margin:0;">The app is distributed as an Android APK.</p>
+      <a href="https://github.com/Fav-11/hymnapp/releases/download/v1.1.0/app-release.apk" class="btn btn--primary btn--large" style="max-width:300px; width:100%;" id="download-btn" download>Download Android APK</a>
+      <p style="color:var(--text-muted); font-size:0.85rem; margin:0;">Android APK. No account needed to browse and read.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Frequently Asked Questions</h2>
+      <p>Answers to common questions about FSF Hymn.</p>
+    </div>
+    <div class="faq-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.5rem;">
+      <div class="card">
+        <h3>What is FSF Hymn?</h3>
+        <p style="color:var(--text-secondary); font-size:0.95rem; margin:0;">A Christian hymn app for Android. Browse, search, read hymn lyrics and save hymns offline.</p>
+      </div>
+      <div class="card">
+        <h3>Do I need an account?</h3>
+        <p style="color:var(--text-secondary); font-size:0.95rem; margin:0;">No. Browse and read for free without an account. Sign-in only for purchase and restore.</p>
+      </div>
+      <div class="card">
+        <h3>How does offline access work?</h3>
+        <p style="color:var(--text-secondary); font-size:0.95rem; margin:0;">Save hymns for offline reading. Offline saving requires a one-time ₦500 purchase.</p>
+      </div>
+      <div class="card">
+        <h3>How do I contact support?</h3>
+        <p style="color:var(--text-secondary); font-size:0.95rem; margin:0;">Visit our <a href="/support.html" style="color:var(--brand-wine);">Support page</a> for help.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="/assets/fsflogo2.jpg" alt="FSF Hymn logo" />
+          <div style="font-family:var(--font-display); font-size:1.25rem; font-weight:400; color:var(--text-primary);">FSF <span style="color:var(--brand-wine);">Hymn</span></div>
+        </div>
+        <p style="color:var(--text-secondary); font-size:0.9rem; line-height:1.6; margin-bottom:1.5rem;">Christian hymns for worship and praise. Browse, search, read and save hymns offline on Android.</p>
+        <div class="developer">
+          <span>&#169;</span> <span style="color:var(--text-primary); font-weight:500;">J-tech</span>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">App</div>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Legal &amp; Support</div>
+        <ul class="footer-links">
+          <li><a href="/privacy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms of Service</a></li>
+          <li><a href="/support.html">Contact Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Get the App</div>
+        <ul class="footer-links">
+          <li><a href="#get-app" class="btn btn--outline btn--sm" style="width:100%; justify-content:center;">Download Android APK</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p><span id="year"></span> J-tech. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const btn = document.querySelector('.mobile-menu-btn');
+const menu = document.getElementById('mobile-menu');
+const closeBtn = document.querySelector('.mobile-menu-close');
+
+function openMenu() {
+  menu.classList.add('open');
+  btn.setAttribute('aria-expanded', 'true');
+}
+
+function closeMenu() {
+  menu.classList.remove('open');
+  btn.setAttribute('aria-expanded', 'false');
+}
+
+btn.addEventListener('click', openMenu);
+closeBtn.addEventListener('click', closeMenu);
+
+menu.querySelectorAll('a').forEach((a) => {
+  a.addEventListener('click', closeMenu);
+});
+</script>
+</body>
+</html>

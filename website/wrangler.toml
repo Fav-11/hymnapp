@@ -1,0 +1,8 @@
+name = "fsfhymn"
+compatibility_date = "2026-12-26"
+# Cloudflare Pages project deployment
+# Deploy with: wrangler pages deploy dist --project-name=fsfhymn
+pages_build_output_dir = "dist"
+
+[observability]
+enabled = true
