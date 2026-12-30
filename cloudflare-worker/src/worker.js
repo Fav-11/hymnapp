@@ -27,11 +27,11 @@ const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 // The `buildNumber` must match pubspec.yaml's version (e.g. 1.0.0+1 → 1).
 // The `url` is the GitHub release asset download URL for that tag.
 const UPDATE_MANIFEST = {
-  version: '1.1.1',
-  buildNumber: 3,
+  version: '1.1.2',
+  buildNumber: 4,
   url:
-    'https://github.com/Fav-11/hymnapp/releases/download/v1.1.1/app-release.apk',
-  notes: 'Settings tab, secure account deletion with entitlement revocation, Privacy Policy and Terms links, support email update, and offline-hymn management in the Saved tab.',
+    'https://github.com/Fav-11/hymnapp/releases/download/v1.1.2/app-release.apk',
+  notes: 'Fixed the in-app update installer (downloaded APK now opens correctly), plus Settings tab, secure account deletion, legal links, and support email update.',
   mandatory: true,
 };
 

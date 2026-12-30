@@ -42,3 +42,9 @@ android {
 flutter {
     source = "../.."
 }
+
+// androidx.core provides the FileProvider used to share the downloaded
+// update APK with the system installer.
+dependencies {
+    implementation("androidx.core:core-ktx:1.15.0")
+}

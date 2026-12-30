@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:http/http.dart' as http;
-import 'package:url_launcher/url_launcher.dart';
 
 import '../../data/services/update_service.dart';
 import '../../core/theme/tokens.dart';
+
+/// Native channel that opens the package installer for a downloaded APK via
+/// a FileProvider content:// URI (a plain file:// URI is forbidden across
+/// apps on Android 7+ and unreadable by the installer).
+const MethodChannel _installerChannel = MethodChannel('fsfhymn/installer');
 
 /// Shows a mandatory update dialog styled like the payment sheet.
 /// The user cannot dismiss it — they must update or close the app.
@@ -59,11 +64,30 @@ class _UpdateDialogState extends State<_UpdateDialog> {
         progress: progress,
       );
 
-      // Open Android package installer.
-      await launchUrl(Uri.file(filePath), mode: LaunchMode.externalApplication);
-
+      // Hand the downloaded APK to the Android package installer through
+      // the FileProvider channel.
+      final result = await _installerChannel.invokeMethod<String>(
+        'installApk',
+        {'path': filePath},
+      );
+      if (result == 'ok') {
+        if (!mounted) return;
+        await widget.onUpdateComplete();
+      } else {
+        if (!mounted) return;
+        setState(() {
+          _downloading = false;
+          _error = 'The update downloaded but could not be opened. '
+              'Please try again.';
+        });
+      }
+    } on PlatformException {
       if (!mounted) return;
-      await widget.onUpdateComplete();
+      setState(() {
+        _downloading = false;
+        _error = 'The update downloaded but the installer did not open. '
+            'Please try again.';
+      });
     } catch (e) {
       if (!mounted) return;
       setState(() {

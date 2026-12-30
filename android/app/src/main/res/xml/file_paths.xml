@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paths shared via FileProvider. The in-app updater saves the downloaded
+     APK to the cache directory root, so the whole cache is shared. -->
+<paths>
+    <cache-path name="cache" path="." />
+</paths>
